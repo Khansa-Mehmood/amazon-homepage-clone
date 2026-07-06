@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone - Shop Online</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border-white">
+                <div class="logo-img"></div>
+            </div>
+
+            <div class="nav-address border-white">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-second">United States</p>
+                </div>
+            </div>
+
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All Departments</option>
+                    <option>Electronics</option>
+                    <option>Computers</option>
+                    <option>Smart Home</option>
+                </select>
+                <input type="text" placeholder="Search Amazon" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="nav-lang border-white">
+                <div class="flag-icon"></div>
+                <p>EN</p>
+                <i class="fa-solid fa-caret-down caret"></i>
+            </div>
+
+            <div class="nav-signin border-white">
+                <p class="nav-line-1">Hello, sign in</p>
+                <p class="nav-line-2">Account & Lists <i class="fa-solid fa-caret-down caret"></i></p>
+            </div>
+
+            <div class="nav-orders border-white">
+                <p class="nav-line-1">Returns</p>
+                <p class="nav-line-2">& Orders</p>
+            </div>
+
+            <div class="nav-cart border-white" id="cartBtn">
+                <div class="cart-icon-container">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cartCount">0</span>
+                </div>
+                <p class="nav-line-2">Cart</p>
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-all border-white">
+                <i class="fa-solid fa-bars"></i>All
+            </div>
+            <div class="panel-ops">
+                <p class="border-white">Today's Deals</p>
+                <p class="border-white">Customer Service</p>
+                <p class="border-white">Registry</p>
+                <p class="border-white">Gift Cards</p>
+                <p class="border-white">Sell</p>
+            </div>
+            <div class="panel-deals border-white">Shop deals in Electronics</div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?q=80&w=2070');"></div>
+        </div>
+        <div class="hero-msg">
+            <p>You are on amazon.com. You can also shop on Amazon China for millions of products with fast local delivery. <a href="#">Click here to go to amazon.cn</a></p>
+        </div>
+    </section>
+
+    <main class="shop-section" id="productGrid"></main>
+
+    <footer>
+        <div class="foot-panel1" id="backToTop">Back to Top</div>
+        <div class="foot-panel2">
+            <ul><p>Get to Know Us</p><a>Careers</a><a>Blog</a><a>About Amazon</a></ul>
+            <ul><p>Make Money with Us</p><a>Sell products on Amazon</a><a>Become an Affiliate</a></ul>
+            <ul><p>Amazon Payment Products</p><a>Amazon Business Card</a><a>Shop with Points</a></ul>
+            <ul><p>Let Us Help You</p><a>Your Account</a><a>Your Orders</a><a>Help</a></ul>
+        </div>
+        <div class="foot-panel3"><div class="logo"></div></div>
+        <div class="foot-panel4">
+            <div class="pages"><a>Conditions of Use</a><a>Privacy Notice</a></div>
+            <div class="copyright">© 1996-2026, Amazon.com, Inc. or its affiliates</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
